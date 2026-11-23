@@ -2458,7 +2458,7 @@
             "dividend": "23",
             "dividend_type": "final",
             "ex_date": "2026-11-13",
-            "fiscal_year": "2025",
+            "fiscal_year": "2026",
             "payment_date": "2026-11-24"
         },
         {
@@ -5513,6 +5513,13 @@
         }
     ],
     "BBCA.JK": [
+        {
+            "dividend": "35",
+            "dividend_type": "interim",
+            "ex_date": "2026-11-30",
+            "fiscal_year": "2026",
+            "payment_date": "2026-12-16"
+        },
         {
             "dividend": "25.0",
             "dividend_type": "interim",
@@ -21214,6 +21221,13 @@
         }
     ],
     "JTPE.JK": [
+        {
+            "dividend": "10",
+            "dividend_type": "interim",
+            "ex_date": "2026-11-30",
+            "fiscal_year": "2026",
+            "payment_date": "2026-12-17"
+        },
         {
             "dividend": "31.0",
             "dividend_type": "final",

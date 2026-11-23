@@ -1,5 +1,12 @@
 [
     {
+        "ex_date": "2026-11-30",
+        "dividend": "10",
+        "payment_date": "2026-12-17",
+        "fiscal_year": "2026",
+        "dividend_type": "interim"
+    },
+    {
         "ex_date": "2026-06-10",
         "dividend": "31.0",
         "payment_date": "2026-06-26",
